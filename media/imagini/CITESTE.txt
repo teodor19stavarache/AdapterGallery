@@ -1,0 +1,10 @@
+Pune aici fișierele tale de imagini (.png, .jpg).
+
+Exemple de imagini gratuite (fără drepturi de autor) de pe Unsplash:
+- Natură: https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800
+- Pădure: https://images.unsplash.com/photo-1448375240586-882707db888b?w=800
+- Peisaj: https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800
+- Tehnologie: https://images.unsplash.com/photo-1518770660439-4636190af475?w=800
+- Abstract: https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800
+
+Salvează-le ca: foto1.jpg, foto2.jpg, etc.

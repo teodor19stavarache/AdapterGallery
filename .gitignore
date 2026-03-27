@@ -1,0 +1,26 @@
+# Fisiere compilate
+out/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fisiere media personale (nu le urca pe GitHub)
+media/imagini/*.jpg
+media/imagini/*.jpeg
+media/imagini/*.png
+media/video/*.mp4
+media/documente/*.docx
+media/documente/*.xlsx
+media/documente/*.pdf

@@ -1,0 +1,4 @@
+Pune aici fișierele tale de test:
+- documente Word (.docx)
+- tabele Excel (.xlsx)  
+- fișiere PDF (.pdf)
